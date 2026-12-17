@@ -29,6 +29,15 @@ I build web apps, backend APIs and AI-powered systems, and I'm open to fullstack
 **Also:** Vite, scikit-learn, LLM-as-a-Judge, Docker, Git LFS, Postman<br>
 **Learning now:** Next.js, NestJS, TypeScript, AI agents, RAG
 
+## My last months on GitHub
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/output/city-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/output/city-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/output/city-dark.svg">
+  <img src="https://raw.githubusercontent.com/Piriya365/Piriya365/output/city-light.svg" alt="My contributions as a city: every day is a block, and busier days stand taller." width="100%">
+</picture>
+
 ## Projects
 
 ### [Phanglive](https://github.com/Piriya365/Phanglive)
