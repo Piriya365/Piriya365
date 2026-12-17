@@ -1,0 +1,34 @@
+# Draws the contribution city again every night and keeps only the newest pictures, on the branch "output".
+name: Contribution city
+
+on:
+  schedule:
+    - cron: "17 17 * * *" # 00:17 in Thailand
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/city-build.mjs "$RUNNER_TEMP/city"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Put the pictures on the branch "output"
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan output
+          git rm -rfq .
+          cp "$RUNNER_TEMP"/city/*.svg .
+          git add -- *.svg
+          git commit -qm "The contribution city today"
+          git push -qf origin output
