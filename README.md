@@ -1,49 +1,52 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Piriya%20Inkhan&fontSize=48&fontAlignY=36&desc=Fullstack%20Developer%20·%20AI%20Enthusiast&descAlignY=58&descSize=18&fontColor=ffffff&color=0:0f172a,100:6366f1" width="100%"/>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/name-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/name-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/name-dark.svg">
+  <img src="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/name-light.svg" alt="Piriya Inkhan" width="100%">
+</picture>
 
-<a href="https://github.com/piriya365"><img src="https://img.shields.io/badge/GitHub-piriya365-0f172a?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="mailto:i.piriya2003@gmail.com"><img src="https://img.shields.io/badge/Email-i.piriya2003@gmail.com-6366F1?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://www.facebook.com/piriya123"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white"/></a>
-<a href="https://www.instagram.com/lilphxobaby"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
+**Fullstack developer in Chiang Mai, Thailand.**<br>
+I build web apps, backend APIs and AI-powered systems, and I'm open to fullstack projects.
+
+<a href="mailto:i.piriya2003@gmail.com"><img src="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/key-email.svg" alt="Email" height="60"></a>
+<a href="https://www.facebook.com/piriya123"><img src="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/key-facebook.svg" alt="Facebook" height="60"></a>
+<a href="https://www.instagram.com/lilphxobaby"><img src="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/key-instagram.svg" alt="Instagram" height="60"></a>
 
 </div>
 
-## About
+## What I build with
 
-Fullstack Developer based in Chiang Mai, Thailand. I build web applications, backend APIs and AI-powered systems — from React/Next.js frontends to NestJS and Django backends, RAG pipelines and computer vision.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/stack-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/stack-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/Piriya365/Piriya365/main/assets/stack-light.svg" alt="Four floors turning together. Frontend: React, Next.js, Vue.js, Tailwind CSS. Backend: NestJS, Node.js, Laravel, Django. AI: RAG, Vector Search, Ollama, YOLO, OpenCV. Data: PostgreSQL, MySQL, MongoDB, Firebase." width="100%">
+</picture>
 
-Open to fullstack development projects.
+**Languages:** TypeScript, JavaScript, Python, PHP, Java, Kotlin, C/C++, C#<br>
+**Also:** Vite, scikit-learn, LLM-as-a-Judge, Docker, Git LFS, Postman<br>
+**Learning now:** Next.js, NestJS, TypeScript, AI agents, RAG
 
-## Tech Stack
+## Projects
 
-| | |
-|---|---|
-| **Frontend** | React · Next.js · Vue.js · Tailwind CSS · Vite |
-| **Backend** | Node.js · NestJS · Laravel · Django |
-| **Languages** | TypeScript · JavaScript · Python · PHP · Java · Kotlin · C/C++ · C# |
-| **Data** | PostgreSQL · MySQL · MongoDB · Firebase |
-| **AI / ML** | RAG · Vector Search · Ollama · LLM-as-a-Judge · YOLOv8/YOLOv11 · OpenCV · scikit-learn |
-| **Tools** | Git/Git LFS · Docker · Postman |
+### [Phanglive](https://github.com/Piriya365/Phanglive)
+A desktop app for Mac and Windows that helps shops run TikTok lives: it answers comments, keeps every chat, times who is on camera and updates itself.<br>
+`Rust` `Tauri` `React` `TypeScript`
 
-<p>
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,tailwind,nodejs,nestjs,laravel,django,python,mongodb,mysql,firebase,docker&perline=15"/>
-</p>
+### [FIXXY Motorservice](https://github.com/Piriya365/Fixxy_internship)
+A website for a car repair shop, with online booking, a parts store, customer accounts and an admin console.<br>
+`Next.js` `NestJS` `Firebase` `Tailwind CSS`
 
-## Featured Projects
-
-**AI Agent Comparison System**
-Benchmarks multiple AI engines on the same workflow and knowledge base, then scores answers with LLM-as-a-Judge (accuracy, groundedness, hallucination, F1, latency, token usage).
+### AI Agent Comparison System
+Runs several AI engines on the same workflow and knowledge base, then scores their answers with LLM-as-a-Judge on accuracy, groundedness, hallucination, F1, latency and token use.<br>
 `n8n` `Ollama` `RAG` `MongoDB Atlas Vector Search`
 
-**Dormitory Management System**
-Flutter mobile app and Django admin on Firebase — rooms, payments, maintenance requests, notifications, resident–admin chat and role-based access.
+### Dormitory Management System
+A Flutter app for residents and a Django admin for staff: rooms, payments, repair requests, notifications, chat and role-based access.<br>
 `Flutter` `Django` `Firebase Firestore`
 
-**Computer Vision Experiments**
-Object detection, tracking and pose estimation running on Raspberry Pi.
+### Computer Vision Experiments
+Object detection, tracking and pose estimation running on a Raspberry Pi.<br>
 `Python` `YOLOv8` `OpenCV`
-
-## Currently Learning
-
-Next.js · NestJS · TypeScript · AI Agents · RAG
